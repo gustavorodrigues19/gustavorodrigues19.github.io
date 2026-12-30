@@ -135,7 +135,7 @@ This repository is public, so drafts pushed here can be read by anyone. Keep pri
 ## Plan
 
 - [x] **1. Foundation:** Next.js, TypeScript, Tailwind, Biome, tokens, font and checks on pull requests
-- [ ] **2. Header:** navigation, photo circle, introduction and companies
+- [x] **2. Header:** navigation, photo circle, introduction and companies
 - [ ] **3. Home content:** skills, timeline, interests and contact
 - [ ] **4. Blog:** MDX, article page, blog index and code blocks
 - [ ] **5. Discovery:** metadata, share images, sitemap and RSS

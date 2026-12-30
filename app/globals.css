@@ -22,10 +22,23 @@
   body {
     background-color: var(--color-white);
     color: var(--color-ink);
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    :root {
+      scroll-behavior: smooth;
+    }
   }
 
   :focus-visible {
     outline: 3px solid currentColor;
     outline-offset: 4px;
   }
+}
+
+/* Side padding shared by every section: content is at most 1216px wide. */
+@utility gutter {
+  padding-inline: max(1.25rem, 5vw, calc((100vw - 76rem) / 2));
 }
