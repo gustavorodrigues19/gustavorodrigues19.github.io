@@ -7,7 +7,7 @@ const buttonStyle =
 
 export function Hero() {
   return (
-    <div className="pb-[clamp(3.25rem,6.2vw,5.5rem)] text-center">
+    <div className="pt-5 pb-[clamp(3.25rem,6.2vw,5.5rem)] text-center">
       <PhotoCircle />
       <div className="gutter mt-7">
         <h1 className="text-[clamp(2.75rem,6.6vw,5.5rem)] leading-[1.02] font-extrabold text-balance">
@@ -36,7 +36,7 @@ export function Hero() {
 /** The photo in the centre circle of a football pitch, on the halfway line. */
 function PhotoCircle() {
   return (
-    <div className="relative mt-5 flex justify-center">
+    <div className="relative flex justify-center">
       <div className="absolute inset-x-0 top-1/2 h-[3px] -translate-y-1/2 bg-line" />
       <div className="relative rounded-full border-[3px] border-line bg-pitch p-[clamp(2.75rem,4.2vw,3.75rem)]">
         <Image
