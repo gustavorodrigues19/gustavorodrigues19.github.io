@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Colors from the Figma file, "Version 2" frames. */
+@theme {
+  --color-pitch: #12402f;
+  --color-line: #5b9179;
+  --color-ball: #dcf04a;
+  --color-ink: #10241b;
+  --color-muted: #4d6157;
+  --color-rule: #c9d6cc;
+}
+
+@theme inline {
+  --font-sans: var(--font-schibsted), system-ui, sans-serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    background-color: var(--color-white);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+  }
+}
