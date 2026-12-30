@@ -10,7 +10,8 @@ const schibsted = Schibsted_Grotesk({
 
 export const metadata: Metadata = {
   title: "Gustavo Rodrigues",
-  description: "Full stack developer, teacher and sports fan, living in Lisbon.",
+  description:
+    "Full stack developer, teacher and sports fan, living in Lisbon.",
 }
 
 export default function RootLayout({ children }: { children: ReactNode }) {
