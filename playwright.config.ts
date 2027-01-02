@@ -10,6 +10,7 @@ export default defineConfig({
   webServer: {
     command: `python3 -m http.server ${port} --bind 127.0.0.1 --directory out`,
     port,
+    stderr: "ignore",
     reuseExistingServer: !process.env.CI,
   },
 })
