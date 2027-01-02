@@ -1,0 +1,45 @@
+export const metadata = {
+  title: "How this site is built",
+  description:
+    "A design in Figma, a site made of plain files, and an AI agent that works under written rules.",
+  date: "2027-01-01",
+  tags: ["ai", "workflow", "nextjs"],
+}
+
+I wanted a place of my own to write, and to show who I am beyond a list of jobs. This is how it was put together.
+
+## Design before code
+
+The design was finished in Figma before any code was written. My photo sits in the centre circle of a football pitch, and the yellow is the colour of a tennis ball.
+
+## Plain files, no server
+
+The site uses [Next.js](https://nextjs.org), which builds every page once and saves it as a file. GitHub Pages then serves those files. There is no database, no server and no content system.
+
+Each article is a text file, kept next to the code. It starts with a few details:
+
+```ts
+export const metadata = {
+  title: "How this site is built",
+  date: "2027-01-01",
+  tags: ["ai", "workflow", "nextjs"],
+}
+```
+
+To publish, I merge a pull request, which is a proposed change that can be read and discussed first.
+
+## An AI agent with written rules
+
+An AI agent wrote most of the code. Before it started, we agreed on a file called `CLAUDE.md`. It describes the goal, the tools, the design colours and the rules. One rule is that the agent never invents an opinion, a number or a client for me.
+
+The work was split into small steps:
+
+1. Each step becomes one pull request.
+2. Automatic checks look at the formatting, the types and the build.
+3. Nothing goes live until I approve it.
+
+## What the checks missed
+
+At one point every check passed, and the page still had a white gap between the menu and my photo. It only showed up when the page was drawn and looked at.
+
+The code is public, so you can [read all of it on GitHub](https://github.com/gustavorodrigues19/gustavorodrigues19.github.io), rules included.

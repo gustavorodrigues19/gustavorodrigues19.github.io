@@ -19,7 +19,7 @@ export function Hero() {
         <p className="mx-auto mt-4 max-w-[38.75rem]">{profile.introduction}</p>
         <div className="mt-9 flex flex-wrap justify-center gap-3.5">
           <Link
-            href="/#blog"
+            href="/blog/"
             className={`${buttonStyle} border-ball bg-ball text-ink`}
           >
             Read the blog
