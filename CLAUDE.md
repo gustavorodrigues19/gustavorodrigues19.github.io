@@ -138,7 +138,7 @@ This repository is public, so drafts pushed here can be read by anyone. Keep pri
 - [x] **2. Header:** navigation, photo circle, introduction and companies
 - [x] **3. Home content:** skills, timeline, interests and contact
 - [x] **4. Blog:** MDX, article page, blog index and code blocks
-- [ ] **5. Discovery:** metadata, share images, sitemap and RSS
+- [x] **5. Discovery:** metadata, share images, sitemap and RSS
 - [ ] **6. Tests and deploy:** Playwright, accessibility checks and GitHub Pages
 - [ ] **7. First article**
 

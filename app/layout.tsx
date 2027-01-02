@@ -3,6 +3,8 @@ import { Schibsted_Grotesk } from "next/font/google"
 import type { ReactNode } from "react"
 import { Contact } from "@/components/contact"
 import { SiteNav } from "@/components/site-nav"
+import { profile } from "@/content/profile"
+import { siteUrl } from "@/lib/metadata"
 import "./globals.css"
 
 const schibsted = Schibsted_Grotesk({
@@ -11,9 +13,8 @@ const schibsted = Schibsted_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: "Gustavo Rodrigues",
-  description:
-    "Full stack developer, teacher and sports fan, living in Lisbon.",
+  metadataBase: new URL(siteUrl),
+  title: { default: profile.name, template: `%s | ${profile.name}` },
 }
 
 export default function RootLayout({ children }: { children: ReactNode }) {

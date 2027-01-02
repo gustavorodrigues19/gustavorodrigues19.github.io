@@ -1,13 +1,15 @@
-import type { Metadata } from "next"
 import Link from "next/link"
 import { PostDate } from "@/components/post-date"
+import { pageMetadata } from "@/lib/metadata"
 import { getPosts } from "@/lib/posts"
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "Blog",
   description:
     "Articles by Gustavo Rodrigues about software, AI, teaching and sport.",
-}
+  path: "/blog/",
+  image: "blog",
+})
 
 export default async function BlogPage() {
   const posts = await getPosts()
