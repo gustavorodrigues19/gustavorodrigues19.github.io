@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/metadata"
 import { getPosts } from "@/lib/posts"
 
 export const metadata = pageMetadata({
-  title: "Full stack developer in Lisbon",
+  title: "Gustavo Rodrigues, full stack developer in Lisbon",
   description:
     "Gustavo Rodrigues is a full stack developer and teacher from Brazil, living in Lisbon. He writes about software, AI, teaching and sport.",
   path: "/",
