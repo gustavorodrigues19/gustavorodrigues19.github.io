@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { PostDate } from "@/components/post-date"
+import { pageMetadata } from "@/lib/metadata"
 import { getPost, getSlugs } from "@/lib/posts"
 
 type PostPageProps = {
@@ -19,7 +20,12 @@ export async function generateMetadata({
 }: PostPageProps): Promise<Metadata> {
   const { slug } = await params
   const { post } = await getPost(slug)
-  return { title: post.title, description: post.description }
+  return pageMetadata({
+    title: post.title,
+    description: post.description,
+    path: `/blog/${slug}/`,
+    image: slug,
+  })
 }
 
 export default async function PostPage({ params }: PostPageProps) {
