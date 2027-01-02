@@ -12,7 +12,8 @@
     "build": "next build",
     "lint": "biome check .",
     "format": "biome check --write .",
-    "typecheck": "next typegen && tsc --noEmit"
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "playwright test"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.0",
@@ -25,7 +26,9 @@
     "shiki": "^3.0.0"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
     "@biomejs/biome": "^2.3.0",
+    "@playwright/test": "^1.50.0",
     "@tailwindcss/postcss": "^4.1.0",
     "@types/mdx": "^2.0.13",
     "@types/node": "^22.0.0",
