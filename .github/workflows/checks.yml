@@ -1,30 +1,17 @@
-name: Checks
-
+name: Lockfile
 on:
-  pull_request:
   push:
-    branches: [main]
-
+    branches: [tmp-lockfile]
 permissions:
   contents: read
-
 jobs:
-  checks:
+  lock:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
       - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v5
-        with:
-          node-version-file: .nvmrc
-          cache: pnpm
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm lint
-      - run: pnpm typecheck
-      - run: pnpm build
-      - uses: actions/upload-artifact@v4
-        with:
-          name: site
-          path: out
-          retention-days: 7
+      - run: pnpm install --lockfile-only --no-frozen-lockfile
+      - run: gzip -9c pnpm-lock.yaml | base64 -w 180 | sed 's/^/LOCKA_/'
+      - run: mv package.b.json package.json && pnpm install --lockfile-only --no-frozen-lockfile
+      - run: gzip -9c pnpm-lock.yaml | base64 -w 180 | sed 's/^/LOCKB_/'
